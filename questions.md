@@ -11,7 +11,7 @@ An index is where the data that you want to be searchable is stored. It's a way 
 A record is an individual piece of data that is added to an index, which in turn is what will make that record show up in search results. You can think of it as a single row in a database (or a single row in a spreadsheet). Records are also referred to as objects in our documentation. The way a record/object is represented is as JSON so it'll look like this: { "key": "value" } and the record can have as many or as few attributes as you want (this does affect how much you are charged though). 
 
 **Metrics For Custom Ranking:**
-I'm going to give you an overview answer here for what generally works and then we can work together to understand what's going to work best for your business. Also, this is something that can and will get better over time after we implement the Algolia search and look at the analytics we will be able to work together to further refine the custom ranking metrics. 
+I'm going to give you an overview answer here for what generally works and then we can work together to understand what's going to work best for your business. Also, this is something that can and will get better over time after we implement Algolia search and look at the analytics we will be able to work together to further refine the custom ranking metrics. 
 
 Our ranking algorithm takes care of the contextual part of search (matching keywords, geolocation, etc.) and the custom ranking is designed to help you highlight your best and most valuable products to help you reach business goals. 
 

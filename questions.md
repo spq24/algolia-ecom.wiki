@@ -5,7 +5,7 @@ Hey George,
 No problem at all, glad to help! I'll answer your questions one by one below and any other questions you have let me know.
 
 **What is an index?**
-An index is where the data that you want to be searchable is stored. It's a way of storing data that is optimized for search operations. Storing data in an index is one of the ways that Algolia makes our search really fast. It would be a lot slower if it was stored in a regular transaction database. 
+An index is where the data that you want to be searchable is stored. It's a way of storing data that is optimized for search operations. Storing data in an index is one of the ways that Algolia makes our search really fast. It would be a lot slower if it was stored in a regular transactional database. 
 
 **What are records?**
 A record is an individual piece of data that is added to an index, which in turn is what will make that record show up in search results. You can think of it as a single row in a database (or a single row in a spreadsheet). Records are also referred to as objects in our documentation. The way a record/object is represented is as JSON so it'll look like this: { "key": "value" } and the record can have as many or as few attributes as you want (this does affect how much you are charged though). 

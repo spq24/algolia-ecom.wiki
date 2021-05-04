@@ -35,11 +35,15 @@ Hi Leo,
 
 That's great to hear! No, there will not need to be a lot of development work. That's one of the core benefits of using Algolia vs. trying to roll your own search system. With Algolia you have a choice as to how you want to do things. I'll give you the lower code version of getting started since that seems to be what you are going for, but just so you know everything can be done via our API's if you would rather handle it with code. 
 
+**High Level Overview:**
 1. Create your account on Algolia [here](https://www.algolia.com/users/sign_up)
 2. Create a new index by going to the Indices page and clicking the New dropdown menu towards the upper left. Then click "Index"
 3. Import your data to the index you just created by either uploading a file (CSV or JSON are the most common file formats) or manually create the entries.
 4. Configure searchable attributes, relevance settings, and other settings for your index in the configuration tab on the index page. 
 5. Integrate Algolia into your app. We have a lot of different client libraries and UI widgets ([link here](https://www.algolia.com/doc/)) that can be used, which makes this process a lot faster and easier. 
+6. You are done! 
+
+End to end it can take as little as an hour to implement depending on how much data you have and how much you want to customize the settings. 
 
 Thank you,
 Steve Quatrani
